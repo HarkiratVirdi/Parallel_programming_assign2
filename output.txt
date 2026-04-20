@@ -1,0 +1,80 @@
+Creating original random dataset...
+
+=========== RUN 1 ===========
+Sequential time:   12802,19 ms
+Pipeline time:     5354,76 ms
+Pipeline correct:  True
+Parallel.For time: 6057,33 ms
+Parallel.For correct: True
+
+=========== RUN 2 ===========
+Sequential time:   17281,68 ms
+Pipeline time:     5660,99 ms
+Pipeline correct:  True
+Parallel.For time: 3869,37 ms
+Parallel.For correct: True
+
+=========== RUN 3 ===========
+Sequential time:   15889,87 ms
+Pipeline time:     8734,59 ms
+Pipeline correct:  True
+Parallel.For time: 3869,80 ms
+Parallel.For correct: True
+
+=========== RUN 4 ===========
+Sequential time:   16878,83 ms
+Pipeline time:     6723,04 ms
+Pipeline correct:  True
+Parallel.For time: 3629,03 ms
+Parallel.For correct: True
+
+=========== RUN 5 ===========
+Sequential time:   19182,00 ms
+Pipeline time:     5895,53 ms
+Pipeline correct:  True
+Parallel.For time: 3235,45 ms
+Parallel.For correct: True
+
+=========== RUN 6 ===========
+Sequential time:   14675,34 ms
+Pipeline time:     5380,12 ms
+Pipeline correct:  True
+Parallel.For time: 3334,53 ms
+Parallel.For correct: True
+
+=========== RUN 7 ===========
+Sequential time:   13215,58 ms
+Pipeline time:     5660,89 ms
+Pipeline correct:  True
+Parallel.For time: 2649,02 ms
+Parallel.For correct: True
+
+=========== RUN 8 ===========
+Sequential time:   12127,34 ms
+Pipeline time:     4755,20 ms
+Pipeline correct:  True
+Parallel.For time: 2642,09 ms
+Parallel.For correct: True
+
+=========== RUN 9 ===========
+Sequential time:   14249,16 ms
+Pipeline time:     4206,78 ms
+Pipeline correct:  True
+Parallel.For time: 2691,73 ms
+Parallel.For correct: True
+
+=========== RUN 10 ===========
+Sequential time:   12546,64 ms
+Pipeline time:     4615,19 ms
+Pipeline correct:  True
+Parallel.For time: 2639,83 ms
+Parallel.For correct: True
+
+=========== FINAL RESULTS ===========
+Average Sequential Time:   14884,86 ms
+Average Pipeline Time:     5698,71 ms
+Average Parallel.For Time: 3461,82 ms
+
+=========== SPEEDUPS ===========
+Pipeline Speedup:     2,6120x
+Parallel.For Speedup: 4,2997x
